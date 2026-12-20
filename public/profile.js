@@ -3,7 +3,7 @@ const profile = {
   email: "rahulgupta9129@gmail.com",
   linkedIn: "https://www.linkedin.com/in/rahul-kumar-gupta-02a161191/",
   github: "https://github.com/rkgupta8858",
-  resume: "https://drive.google.com/file/d/1go5v8hy08MwB1pSx0TVA8LiY6k-ufi0T/view?usp=sharing",
+  resume: "https://drive.google.com/file/d/1_cnfaAKudPlR24gwNwBLNL9nmKUHa8yr/view?usp=sharing",
 };
 
 const contactLinks = document.querySelector("#contact-links");
